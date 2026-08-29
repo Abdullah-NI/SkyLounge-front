@@ -260,7 +260,7 @@ BREVO_SENDER_NAME=sender name
 CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
 CLOUDINARY_API_KEY=your_cloudinary_api_key
 CLOUDINARY_API_SECRET=your_cloudinary_api_secret
-CLOUDINARY_UPLOAD_PRESET=skylounge_preset
+CLOUDINARY_UPLOAD_PRESET=your_preset
 ```
 
 > [!WARNING]
@@ -406,6 +406,6 @@ backend/
 
 **Abdullah Ansari**
 
-- **GitHub**: [[Add GitHub URL](https://github.com/Abdullah-NI)]
-- **LinkedIn**: [\[Add LinkedIn URL](https://www.linkedin.com/in/abdullah-ansari-dbd)]
+- **GitHub**: https://github.com/Abdullah-NI
+- **LinkedIn**: https://www.linkedin.com/in/abdullah-ansari-dbd
 
