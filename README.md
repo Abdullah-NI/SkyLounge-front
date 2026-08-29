@@ -246,15 +246,15 @@ JWT_SECRET=your_super_secret_jwt_key_min_32_chars
 JWT_EXPIRES_IN=7d
 
 # Default Initial Admin Credentials (for seed script)
-ADMIN_NAME=Sky Lounge Admin
-ADMIN_EMAIL=admin@skylounge.com
+ADMIN_NAME=Admin name
+ADMIN_EMAIL=admin@gmail.com
 ADMIN_PASSWORD=your_secure_admin_password
-ADMIN_PHONE=9760999444
+ADMIN_PHONE=xxxxxxxxxx
 
 # Brevo Transactional Email Configuration
 BREVO_API_KEY=your_brevo_api_key
-BREVO_SENDER_EMAIL=noreply@skylounge.com
-BREVO_SENDER_NAME=Sky Lounge Restaurant
+BREVO_SENDER_EMAIL=noreply@.com
+BREVO_SENDER_NAME=sender name
 
 # Cloudinary Storage Configuration
 CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
@@ -406,6 +406,6 @@ backend/
 
 **Abdullah Ansari**
 
-- **GitHub**: [Add GitHub URL]
-- **LinkedIn**: [Add LinkedIn URL]
-- **Portfolio**: [Add Portfolio URL]
+- **GitHub**: [[Add GitHub URL](https://github.com/Abdullah-NI)]
+- **LinkedIn**: [\[Add LinkedIn URL](https://www.linkedin.com/in/abdullah-ansari-dbd)]
+
