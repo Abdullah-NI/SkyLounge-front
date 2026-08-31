@@ -83,9 +83,13 @@ export const loginUser = asyncHandler(async (req, res) => {
 // @route   POST /api/auth/logout
 // @access  Public
 export const logoutUser = asyncHandler(async (req, res) => {
+  const isProduction = process.env.NODE_ENV === 'production';
   res.cookie('token', '', {
     httpOnly: true,
+    secure: isProduction,
+    sameSite: isProduction ? 'none' : 'lax',
     expires: new Date(0),
+    path: '/',
   });
   res.json({ success: true, message: 'Logged out successfully' });
 });
@@ -292,9 +296,13 @@ export const resetPassword = asyncHandler(async (req, res) => {
   await PasswordReset.deleteMany({ email });
 
   // Invalidate any active session cookie
+  const isProduction = process.env.NODE_ENV === 'production';
   res.cookie('token', '', {
     httpOnly: true,
+    secure: isProduction,
+    sameSite: isProduction ? 'none' : 'lax',
     expires: new Date(0),
+    path: '/',
   });
 
   res.json({
