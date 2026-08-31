@@ -7,7 +7,18 @@ export const requireAuth = asyncHandler(async (req, res, next) => {
 
   if (req.cookies && req.cookies.token) {
     token = req.cookies.token;
-  } else if (req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
+  } else if (req.headers.cookie) {
+    const rawCookies = req.headers.cookie.split(';');
+    for (const c of rawCookies) {
+      const [key, val] = c.trim().split('=');
+      if (key === 'token') {
+        token = val;
+        break;
+      }
+    }
+  }
+
+  if (!token && req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
     token = req.headers.authorization.split(' ')[1];
   }
 
@@ -38,7 +49,18 @@ export const optionalAuth = asyncHandler(async (req, res, next) => {
 
   if (req.cookies && req.cookies.token) {
     token = req.cookies.token;
-  } else if (req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
+  } else if (req.headers.cookie) {
+    const rawCookies = req.headers.cookie.split(';');
+    for (const c of rawCookies) {
+      const [key, val] = c.trim().split('=');
+      if (key === 'token') {
+        token = val;
+        break;
+      }
+    }
+  }
+
+  if (!token && req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
     token = req.headers.authorization.split(' ')[1];
   }
 

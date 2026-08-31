@@ -7,7 +7,11 @@ const generateToken = (res, userId, role) => {
     { expiresIn: process.env.JWT_EXPIRES_IN || '7d' }
   );
 
-  const isProduction = process.env.NODE_ENV === 'production';
+  const isProduction =
+    process.env.NODE_ENV === 'production' ||
+    Boolean(process.env.RENDER) ||
+    Boolean(process.env.RENDER_SERVICE_ID) ||
+    (process.env.CLIENT_URL && process.env.CLIENT_URL.startsWith('https'));
 
   res.cookie('token', token, {
     httpOnly: true,
